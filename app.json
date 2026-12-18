@@ -1345,6 +1345,10 @@
     {
       "name": "zzeb-yulong",
       "url": "https://raw.githubusercontent.com/fishdown/Icon/master/app/zzeb-yulong.png"
+    },
+    {
+      "name": "zzeb-monthd",
+      "url": "https://raw.githubusercontent.com/fishdown/Icon/master/app/zzeb-monthd.png"
     }
   ]
 }

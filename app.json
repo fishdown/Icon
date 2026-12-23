@@ -1349,6 +1349,10 @@
     {
       "name": "zzeb-monthd",
       "url": "https://raw.githubusercontent.com/fishdown/Icon/master/app/zzeb-monthd.png"
+    },
+    {
+      "name": "cmcc",
+      "url": "https://raw.githubusercontent.com/fishdown/Icon/master/app/cmcc.png"
     }
   ]
 }

@@ -1357,6 +1357,10 @@
     {
       "name": "media",
       "url": "https://raw.githubusercontent.com/fishdown/Icon/master/app/media.png"
+    },
+    {
+      "name": "zmfs",
+      "url": "https://raw.githubusercontent.com/fishdown/Icon/master/app/zmfs.png"
     }
   ]
 }
